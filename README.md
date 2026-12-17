@@ -1,14 +1,5 @@
 # Market TV Studio
 
-Experimental Mac app. Early build for testing.
+[Download Market TV Studio for Mac](https://github.com/treister/market-tv-studio/releases/download/v0.1.0-prealpha.3/Market-TV-Studio-0.1.0-prealpha.3-macOS-arm64.dmg) · Apple silicon · macOS 27 or later
 
-**[Download v0.1.0-prealpha.2](https://github.com/treister/market-tv-studio/releases/download/v0.1.0-prealpha.2/Market-TV-Studio-0.1.0-prealpha.2-macOS-arm64.dmg)** · Apple Silicon · macOS27.0
-
-Setup and functionality are unfinished. External accounts may be required;
-provider charges apply. Source code is private.
-
-- [Known issues](KNOWN_ISSUES.md)
-- [Report a problem](https://github.com/treister/market-tv-studio/issues/new/choose)
-- [Private security report](https://github.com/treister/market-tv-studio/security/advisories/new)
-
-Do not post credentials or private data in issues.
+Open the DMG and drag **Market TV Studio** into **Applications**.
